@@ -1,0 +1,1 @@
+lame -h -v -b 112 -V 1 sample.wav sample.mp3

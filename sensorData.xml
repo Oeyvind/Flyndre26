@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<datastream>
+	<title>Flyndra - sensorer</title>
+	<description>Sensor data from Flyndre soundsculpture.</description>
+	<link>http://www.flyndresang.no/</link>
+	<lastBuildDate>Wed, 22 Jun 2016 08:36:20 +0000</lastBuildDate>
+	<sensor>
+	<title>MoonPhase</title>
+		<rangeMin>0.0000</rangeMin>
+		<rangeMax>1.0000</rangeMax>
+		<value>0.569307</value>
+	</sensor>
+	<sensor>
+		<title>MoonIlluminated</title>
+		<rangeMin>0.0000</rangeMin>
+		<rangeMax>1.0000</rangeMax>
+		<value>0.861385</value>
+	</sensor>
+	<sensor>
+		<title>Temperature</title>
+		<rangeMin>-20.0000</rangeMin>
+		<rangeMax>50.0000</rangeMax>
+		<value>25.000000</value>
+	</sensor>
+	<sensor>
+		<title>TemperatureAverage</title>
+		<rangeMin>0.0000</rangeMin>
+		<rangeMax>1.0000</rangeMax>
+		<value>0.500000</value>
+	</sensor>
+	<sensor>
+		<title>LightIntensity</title>
+		<rangeMin>0.0000</rangeMin>
+		<rangeMax>1.0000</rangeMax>
+		<value>0.500000</value>
+	</sensor>
+	<sensor>
+		<title>LightAverage</title>
+		<rangeMin>0.0000</rangeMin>
+		<rangeMax>1.0000</rangeMax>
+		<value>0.500000</value>
+	</sensor>
+	<sensor>
+		<title>WaterLevel</title>
+		<rangeMin>0.0000</rangeMin>
+		<rangeMax>1.0000</rangeMax>
+		<value>0.224580</value>
+	</sensor>
+	<sensor>
+		<title>WaterSpeed</title>
+		<rangeMin>0.0000</rangeMin>
+		<rangeMax>1.0000</rangeMax>
+		<value>0.449160</value>
+	</sensor>
+	<sensor>
+		<title>WaterDirection</title>
+		<rangeMin>-1.0000</rangeMin>
+		<rangeMax>1.0000</rangeMax>
+		<value>-1.000000</value>
+	</sensor>
+</datastream>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<archive>
+	<title>Soundsculptur Flyndre - sound archive July 2006</title>
+	<description>Soundfile and sensor archive from Flyndre soundsculpture.</description>
+	<link>http://www.flyndresang.no/arkiv/</link>
+	<lastBuildDate>Mon, 31 Jul 2006 16:54:30 +0200</lastBuildDate>
+	<entry>
+		<date>Sat, 29 Jul 2006 14:05:02 +0200</date>
+		<sensorData>FlyndraOutput_2006_7_29_14_05_2.xml</sensorData>
+		<soundFile>FlyndraOutput_2006_7_29_14_05_2.mp3</soundFile>
+	</entry>
+	<entry>
+		<date>Sun, 30 Jul 2006 08:23:12 +0200</date>
+		<sensorData>FlyndraOutput_2006_7_30_8_23_12.xml</sensorData>
+		<soundFile>FlyndraOutput_2006_7_30_8_23_12.mp3</soundFile>
+	</entry>
+	<entry>
+		<date>Mon, 31 Jul 2006 16:54:30 +0200</date>
+		<sensorData>FlyndraOutput_2006_7_31_16_54_30.xml</sensorData>
+		<soundFile>FlyndraOutput_2006_7_31_16_54_30.mp3</soundFile>
+	</entry>
+</archive>

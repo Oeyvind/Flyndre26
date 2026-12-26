@@ -1,0 +1,32 @@
+* Temperatur = tempo, aktivitet, livlighet
+
+* Sol, lys = klangvariasjoner, lydene endres "når det kommer sol på dem"
+
+* Flo/Fjære = skifter ut materiale
+	- kan godt være flere typer materiale som fylles på
+	- rekombineres på ulike vis i løpet av høyvannsperiode
+	- ved fjære : noenlunde statisk og modalt materiale
+		- skifter med årstid
+	- ved flo: mere aktivt og tonalt utfordrende
+
+
+* Månefase = spenningsnivå
+	- stemming, register
+	- middels lavt ved null måne
+	- økende mot fullmåne
+	- eksplosivt registerbruk ved (og like etter) fullmåne
+		- både høyt og lavt
+		- stor registral aktivitet i hver linje, og mellom linjene
+	- samlende retning, roe ned ekstremene, føre linjene sammen mot ro (middels lavt ved null måne)
+
+* Årstider påvirker enegriflyt
+	- vår:eksplosiv, mye nytt
+	- sommer:frodig, utviklet, varm
+	- høst: fullendelse, kadens, 
+	- vinter: stillstand, foregripe våren med stillbilder
+
+* En lyd, eller en gruppe lyder for hver ukedag
+
+* Temperatur, i forhold til middelverdi for årstid.
+Velger lyd/klangfarge for melodistemmer.
+Lage inndeling i varme og kalde klangfarger.
